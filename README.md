@@ -1,2 +1,2 @@
-# gear-labok
+# gear-labor
 Machinerie
